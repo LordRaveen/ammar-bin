@@ -1413,4 +1413,6 @@ def main() -> None:
         if notice and not is_agent_mode():
             from rich.console import Console
 
+import utils.transport
+import utils.session
             Console(stderr=True).print(f"\n[yellow]🔔 {notice}[/yellow]\n")
